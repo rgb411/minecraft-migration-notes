@@ -1,0 +1,229 @@
+Important config inventory for `~/Library/Application Support/minecraft/config`
+
+Method:
+- I treated top-level config files as important.
+- I also included subdirectories that clearly hold gameplay, spawn, biome, HUD, or compatibility settings.
+- I did not list every one of the `487` config files here; the backup and restore scripts copy the entire `config/` directory.
+
+Top-level important files:
+
+- MouseTweaks.cfg
+- ShieldExpansion-common.toml
+- aiimprovements-common.toml
+- alexscaves-client.toml
+- alexscaves-general.toml
+- alexsmobs.toml
+- alshanex_familiars-common.toml
+- apoli-client.toml
+- apoli-common.toml
+- appleskin-client.toml
+- apugli-client.toml
+- armorposer-common.toml
+- attributefix.json
+- attributeslib.cfg
+- azurelib.json
+- balm-client.toml
+- balm-common.toml
+- bcc-common.toml
+- calio-common.toml
+- carryon-client.toml
+- carryon-common.toml
+- cataclysm.toml
+- cataclysm_spellbooks_config.toml
+- citadel-common.toml
+- collective.json5
+- companions.toml
+- cosmeticarmorreworked-client.toml
+- cosmeticarmorreworked-common.toml
+- creaturesandbeasts-common.toml
+- cupboard.json
+- curios-client.toml
+- curios-common.toml
+- dacxirons-common.toml
+- disenchanting_table-client.toml
+- disenchanting_table-server.toml
+- dynamic_fps.json
+- easy_villagers-client.toml
+- ec_alexs_caves_plugin.toml
+- ec_aquamirae_plugin.toml
+- ec_iaf_plugin.toml
+- ec_isasb_plugin.toml
+- ec_lec_plugin.toml
+- embeddium-fingerprint.json
+- embeddium-mixins.properties
+- embeddium-options.json
+- enchdesc.json
+- entityculling.json
+- expanded_combat.toml
+- fallingtree.json
+- farmersdelight-client.toml
+- farmersdelight-common.toml
+- ferritecore-mixin.toml
+- fml.toml
+- forge-client.toml
+- gravestone-client.toml
+- healthindicatortxf.json
+- icarus.jsonc
+- ice_and_fire_delight-common.toml
+- ice_and_fire_spellbooks.toml
+- iceandfire-client.toml
+- iceandfire-common.toml
+- immediatelyfast.json
+- inventory_pets_illuminati_blacklist.json
+- inventorypets-common.toml
+- irons_spellbooks-client.toml
+- knightlib.toml
+- legendary_monsters-common.toml
+- modernfix-common.toml
+- modernfix-mixins.properties
+- naturescompass-client.toml
+- naturescompass-common.toml
+- origins-common.toml
+- originsoverhaulmod-common.toml
+- responsive-shields.toml
+- sodiumdynamiclights-client.toml
+- sophisticatedbackpacks-common.toml
+- sophisticatedcore-client.toml
+- sophisticatedcore-common.toml
+
+Important subdirectories and the files seen in them:
+
+- `Obscuria/`
+  - aquamirae-client.toml
+  - aquamirae-common.toml
+  - obscure-api-client.toml
+
+- `advskills_re/`
+  - client.json
+  - common.json
+
+- `alexscaves_biome_generation/`
+  - abyssal_chasm.json
+  - candy_cavity.json
+  - forlorn_hollows.json
+  - magnetic_caves.json
+  - primordial_caves.json
+  - toxic_caves.json
+
+- `alexsmobs/`
+  - many per-mob spawn and feature JSON files were present
+  - examples:
+    - alligator_snapping_turtle_spawns.json
+    - anaconda_spawns.json
+    - bald_eagle_spawns.json
+    - cave_centipede_spawns.json
+    - crimson_mosquito_spawns.json
+    - enderiophage_spawns.json
+    - farseer.json
+    - murmur.json
+    - skreecher.json
+    - underminer.json
+    - warped_mosco_spawns.json
+
+- `artifacts/`
+  - client.json5
+  - common.json5
+
+- `bettercombat/`
+  - client.json5
+  - fallback_compatibility.json
+  - server.json5
+
+- `cataclysm/`
+  - amethyst_crab_spawns.json
+  - coral_golem_spawns.json
+  - deepling_angler_spawns.json
+  - deepling_brute_spawns.json
+  - deepling_priest_spawns.json
+  - deepling_spawns.json
+  - deepling_warlock_spawns.json
+  - koboleton_spawns.json
+
+- `celestisynth/`
+  - celestisynth-client.toml
+
+- `combatroll/`
+  - client.json5
+  - enchantments.json
+  - hud_config.json
+  - server.json5
+
+- `config/`
+  - armoroftheages.json
+
+- `croptopia/`
+  - croptopia_v3.conf
+
+- `fetzis_displays/`
+  - fetzis-displays-config.json
+
+- `iceandfire/`
+  - many biome and spawn-control JSON files were present
+  - examples:
+    - amphithere_biomes.json
+    - cyclops_cave_biomes.json
+    - fire_dragon_biomes.json
+    - fire_dragon_cave_biomes.json
+    - gorgon_temple_biomes.json
+    - hydra_cave_biomes.json
+    - ice_dragon_biomes.json
+    - lightning_dragon_biomes.json
+    - mausoleum_biomes.json
+    - sea_serpent_biomes.json
+    - stymphalian_bird_biomes.json
+
+- `integrated_simply_swords/`
+  - alexscaves.json5
+  - born_in_chaos.json5
+  - general.json5
+  - iceandfire.json5
+  - silver.json5
+
+- `jade/`
+  - hide-blocks.json
+  - hide-entities.json
+  - jade.json
+  - plugins.json
+  - sort-order.json
+
+- `jei/`
+  - blacklist.cfg
+  - ingredient-list-mod-sort-order.ini
+  - ingredient-list-type-sort-order.ini
+  - jei-client.ini
+  - jei-colors.ini
+  - jei-debug.ini
+  - jei-mod-id-format.ini
+  - recipe-category-sort-order.ini
+
+- `justzoom/`
+  - config.txt
+
+- `l2_configs/`
+  - curseofpandora-common.toml
+  - l2complements-client.toml
+  - l2complements-common.toml
+  - l2damagetracker-common.toml
+  - l2library-client.toml
+  - l2library-common.toml
+  - l2screentracker-client.toml
+  - l2screentracker-common.toml
+  - l2tabs-client.toml
+  - l2tabs-common.toml
+  - pandora-common.toml
+
+Other notable config-related directories present:
+
+- konkrete/
+- mcpitanlib/
+- nemos-inventory-sorting/
+- puffish_skills/
+- raccompat/
+- ramcompat/
+- relics/
+- simplyswords_extra/
+- simplyswords_main/
+
+Migration note:
+- Copy the entire `config/` directory on Windows.
+- Do not selectively merge single files unless you are intentionally changing gameplay behavior.
