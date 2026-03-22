@@ -21,6 +21,33 @@
 7. Start the launcher again and select the Forge profile.
 8. Verify that the game launches and the mod list appears.
 
+## Backup package to use
+
+Use the backup archive created on the Mac:
+
+- `minecraft-backup-20260321-212717.zip`
+
+After extracting it on Windows, the extracted folder should contain:
+
+- `README.txt`
+- `minecraft/`
+
+The `minecraft/` folder is the one that contains the files restored into `%APPDATA%\\.minecraft`.
+
+## Restore command
+
+After extracting the backup and placing `restore-minecraft-windows.ps1` next to the extracted backup folder, run this from PowerShell in that directory:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\restore-minecraft-windows.ps1 -BackupRoot .
+```
+
+If you extract the backup somewhere else and want to point directly at it, you can also run:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\restore-minecraft-windows.ps1 -BackupRoot "C:\path\to\minecraft-backup-20260321-212717"
+```
+
 ## What to copy
 
 Required for the modded setup:
@@ -85,4 +112,3 @@ If performance is poor on the Windows laptop, you can raise heap later, but that
 - copying mods without the matching `config/`
 - overwriting a different Windows modpack already in `%APPDATA%\\.minecraft`
 - relying on macOS `runtime/` files on Windows
-
